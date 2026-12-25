@@ -2,5 +2,16 @@
   "schemaVersion": 1,
   "packageName": "@plasius/game-commerce",
   "repository": "Plasius-LTD/game-commerce",
-  "reservations": []
+  "reservations": [
+    {
+      "version": "0.0.0",
+      "reason": "npm-staged-registration",
+      "stageId": "eb296dea-a592-43e9-a15b-cdc88ad2c9ef",
+      "sourceCommit": "9c4d89bb142a1182122d607f022d7152faf4e213",
+      "workflowRunId": 51835226874,
+      "workflowRunAttempt": 1,
+      "artifactId": 17866953441,
+      "sha256": "203cda0f0dcaf875c2cf42f82c640a58a2376fbe426e87793d39b44e2e025a4b"
+    }
+  ]
 }
