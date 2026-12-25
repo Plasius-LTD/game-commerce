@@ -11,19 +11,28 @@ not own world content, actor authority, dialogue, authentication, persistence or
 sitewide Tokens. Prices and balances are opaque game units, with no real-money
 or Token conversion. A quote is not an authenticated authorization token.
 
-## Planned contract
+## Runtime contract
 
 `createTradeEngine({catalogue, prices, policy})` compiles bounded immutable host
 configuration. `quote(request, {merchant, revision, now})` returns a bounded
 buy/sell/barter counteroffer without effects. `parseQuote(value)` validates a
 restored quote. `settle(state, quote, now)` returns both new immutable parties and
 one ledger revision increment, or a controlled failure with no partial effects.
+Success is `{ok: true, state}`; a business failure is `{ok: false, reason, party}`,
+where party is source/player, destination/merchant, both, or null for an offer
+fence. Invalid structure throws fixed `CommerceInputError`. Inputs and host
+configuration remain detached; outputs are immutable.
 
 Policy supplies trade quantity, offered-unit, balance, priced-stock and revision
 ceilings, quote lifetime, minimum buy ratio and per-unit sell ratio. Minimum buy
 total rounds upward; per-unit sell value rounds downward before multiplication.
 Barter credits use that sell value. Inventory owns actual stock movement and
 both final capacities; callers own explicit acceptance and durable commit.
+The [independent workshop consumer](fixtures/consumer/consumer.test.mjs) and
+[strict ESM/CJS declarations consumer](fixtures/consumer/consumer.mts) exercise
+the real installed API without world content. Initial priced stock and balances
+must satisfy the configured host ceilings; overfull pack admission follows the
+inventory runtime's non-increasing-usage rule.
 
 ## Development and tests
 

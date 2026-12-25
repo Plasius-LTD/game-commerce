@@ -74,7 +74,6 @@ npm run test:watch
 
 ```bash
 npm run lint
-npm run format
 ```
 
 > Tip: set up your editor to run ESLint and Prettier on save.
@@ -110,11 +109,11 @@ We label approachable tasks as **good first issue** and **help wanted**.
 
 **Commit messages** (Conventional Commits)
 
-- `feat: add ISO-3166 alpha-3 validator`
-- `fix: correct RFC5322 email regex edge-case`
-- `docs: expand PII redaction examples`
-- `refactor: simplify field builder pipeline`
-- `test: add cases for currency code`
+- `feat: add bounded merchant settlement`
+- `fix: preserve per-unit sell rounding`
+- `docs: explain quote authority boundaries`
+- `refactor: compose shared stock assessment`
+- `test: cover stale offer rollback`
 - `chore: bump dev deps`
 
 **Pull Requests**
@@ -139,8 +138,8 @@ We label approachable tasks as **good first issue** and **help wanted**.
 ## Coding standards
 
 - **Language:** TypeScript with `strict` types.
-- **Style:** ESLint + Prettier.
-- **Tests:** Prefer Vitest (or Jest) + `@testing-library/*` for React-facing bits.
+- **Style:** Follow adjacent TypeScript and the configured ESLint rules.
+- **Tests:** Vitest requirements plus Node tooling and independent packed consumers.
 - **Public API:** Aim for backward compatibility; use SemVer and mark breaking changes clearly (`feat!:` or `fix!:`).
 - **Performance:** Avoid excessive allocations in hot paths; prefer immutable patterns but mind GC pressure.
 - **Docs:** Add TSDoc comments for exported types/functions.
@@ -148,8 +147,9 @@ We label approachable tasks as **good first issue** and **help wanted**.
 ### Runtime validation
 
 - Add tests covering common/edge cases.
-- Cite the source/standard (e.g., ISO/RFC) in comments.
-- Keep regexes readable (use `x`/comments where possible) and benchmark if complex.
+- Reuse Schema strict snapshots/validators and inventory stock/admission.
+- Keep world prices, dialogue, authorization and durable persistence host-owned.
+- Reject invalid inputs with fixed errors; do not log raw validator issues.
 
 ### PII handling
 

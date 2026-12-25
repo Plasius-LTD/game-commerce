@@ -1,0 +1,8 @@
+{
+  "name":"independent-workshop-commerce-consumer",
+  "version":"1.0.0",
+  "private":true,
+  "type":"module",
+  "dependencies":{"@plasius/game-commerce":"file:./adapter.tgz"},
+  "devDependencies":{"@types/node":"26.6.6"}
+}
