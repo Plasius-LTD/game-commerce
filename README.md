@@ -2,8 +2,10 @@
 
 Bounded merchant quotes, barter and pure atomic settlement of game units and
 stock. Work is tracked in [Task1](https://github.com/Plasius-LTD/game-commerce/issues/1).
-Implementation and release qualification are in progress; no usable release is
-available. Do not consume a candidate archive or registration marker.
+Consume only a registry release whose owning main/production CD, provenance and
+installed-consumer checks are verified. Candidate archives, unavailable staging
+entries and registration markers are never production dependencies. See
+[the registration boundary](docs/adrs/0002-temporary-registration-cd-only-releases.md).
 
 The host supplies catalogue, prices, rational pricing policy, limits and time.
 This runtime composes released Schema validation and inventory movement; it does
