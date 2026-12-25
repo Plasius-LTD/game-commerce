@@ -7,6 +7,13 @@ installed-consumer checks are verified. Candidate archives, unavailable staging
 entries and registration markers are never production dependencies. See
 [the registration boundary](docs/adrs/0002-temporary-registration-cd-only-releases.md).
 
+Verified usable release: `@plasius/game-commerce@0.0.1`, published by owning
+main/production [CD51857494630](https://github.com/Plasius-LTD/game-commerce/actions/runs/51857494630).
+Exact registry bytes, signed source/workflow provenance, eight installed archive
+and registry consumer cases each, strict ESM/CJS types and full audits0 pass.
+The temporary registration stage was rejected and the staging list verified empty.
+All usable publication continues through CD; the provider marker is not a release.
+
 The host supplies catalogue, prices, rational pricing policy, limits and time.
 This runtime composes released Schema validation and inventory movement; it does
 not own world content, actor authority, dialogue, authentication, persistence or

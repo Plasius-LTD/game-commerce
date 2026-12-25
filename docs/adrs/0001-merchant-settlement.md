@@ -1,6 +1,6 @@
 # ADR0001: Compose merchant settlement over existing public runtimes
 
-Status: Accepted; implementation/release pending. Task1 under siteStory2661 /
+Status: Accepted; runtime implemented and release verified. Task1 under siteStory2661 /
 Feature2637, inherited `hearthward.family-playtest.enabled` disabled.
 
 Merchant quote/counteroffer/expiry and atomic game-unit settlement are reusable
