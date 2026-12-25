@@ -1,0 +1,28 @@
+{
+  "templateRepository": "Plasius-LTD/schema",
+  "templateSource": "51c5fe7628773f46becbe5ae6de4c95b7ffb91fc",
+  "copiedAtCreation": [
+    ".gitignore",
+    ".npmrc",
+    ".nvmrc",
+    "AGENTS.md",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.md",
+    "FLAGS_AND_CAPABILITIES.md",
+    "LICENSE",
+    "NFR.md",
+    "RETROSPECTIVE_RULES.md",
+    "SECURITY.md",
+    "WORKFLOW.md",
+    "legal/CLA.md",
+    "legal/CORPORATE_CLA.md",
+    "legal/INDIVIDUAL_CLA.md"
+  ],
+  "runtimeSourceCopied": false,
+  "task": 1,
+  "projectItem": "PVTI_lADODcyOBs4BQ2eWzhVFcH0",
+  "runtimeDependencies": {
+    "@plasius/schema": "1.5.9",
+    "@plasius/game-inventory": "0.2.0"
+  }
+}
