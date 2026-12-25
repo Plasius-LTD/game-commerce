@@ -29,8 +29,9 @@ report affected source/destination/both where relevant without exposing IDs.
 New balances and both stock snapshots are returned together only on success.
 
 Use fixed Schema registration names so repeated compilation cannot grow an
-unbounded registry. Each compiled engine retains its own detached configuration
-and schemas; creating another engine cannot change the earlier engine's policy.
+unbounded registry. Shared schemas have fixed structural bounds; each compiled
+engine retains its own detached configuration. Creating another engine cannot
+change the earlier engine's policy.
 Public methods receive time explicitly and perform no I/O, randomness or clock
 reads. Caller input bytes must be bounded before parsing; Schema provides its
 own bounded strict-snapshot traversal in addition to domain row limits.

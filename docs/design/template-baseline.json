@@ -24,5 +24,7 @@
   "runtimeDependencies": {
     "@plasius/schema": "1.5.9",
     "@plasius/game-inventory": "0.2.0"
-  }
+  },
+  "qualifiedToolingRepository": "Plasius-LTD/game-inventory",
+  "qualifiedToolingSource": "ca4f4f3352aab418dc11a6f74e05380270f9366b"
 }
